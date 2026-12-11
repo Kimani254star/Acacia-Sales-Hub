@@ -4,3 +4,8 @@
 - Sales Dashboard rebuilt in the same format as the CRM dashboard: greeting with your first name, 7D / 30D / 90D / 12M / Custom range, New quote and lime New sale buttons, lime Sales invoiced card, Payments received, Outstanding and Sales orders cards with trend lines, Sales invoiced chart (this period vs previous), dark Sales pipeline panel with collection rate, Recent sales, Top-selling products, Low-stock alerts, Overdue invoices and Quick actions.
 - Files changed: index.html, script.js (dashboard replaced inside the existing file, no new JS), sw.js (cache version).
 - All other pages (Customers, Products, Quotes, Orders, Invoices, Payments, Returns, Bulk invoicing, Credit notes, Recurring, Delivery, Statement, Reports, Settings) are untouched.
+
+## Dashboard period filter
+- The period pills on the dashboard are now a dropdown: This financial year, Last financial year, Year to date, This month, Last month, This quarter, Last quarter, Last 30 days, Last 90 days, Last 12 months, This week, Today, All time, Custom range. From/To dates beside it show the selected range; editing them switches to Custom range.
+- Financial year starts in October (set window.ACX_FISCAL_START_MONTH to 1-12 to change it); quarters follow the financial year. The default view is unchanged.
+- File changed: script.js.
